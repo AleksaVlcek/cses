@@ -39,7 +39,7 @@ Executables (`*.exe`) are ignored via `.gitignore`.
 
 | Topic                     |  Solved  |
 | ------------------------- |  :----:  |
-| Introductory Problems     |    23    |
+| Introductory Problems     |    24    |
 | Sorting and Searching     |    1     |
 | Dynamic Programming       |    0     |
 | Graph Algorithms          |    0     |
