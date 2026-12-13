@@ -41,7 +41,7 @@ Executables (`*.exe`) are ignored via `.gitignore`.
 | ------------------------- |  :----:  |
 | Introductory Problems     |    24    |
 | Sorting and Searching     |    2     |
-| Dynamic Programming       |    0     |
+| Dynamic Programming       |    1     |
 | Graph Algorithms          |    0     |
 | Range Queries             |    0     |
 | Tree Algorithms           |    0     |
