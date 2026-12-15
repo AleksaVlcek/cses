@@ -16,20 +16,34 @@ cses/
 │   │   └── ...
 │   ├── sorting_and_searching/
 │   ├── dynamic_programming/
+│   │   ├── dice_combinations.cpp
+│   │   ├── minimizing_coins.rs
+│   │   └── ...
 │   ├── graph_algorithms/
 │   └── ...
 └── README.md
 ```
 
 Each topic has its own folder inside `problems/`, and each problem is a single file named
-after the problem (lowercase, words separated by underscores).
+after the problem (lowercase, words separated by underscores). The extension says which
+language a solution is written in.
 
 ## Running
 
-Solutions are written in C++. To compile and run a single solution:
+Solutions are written in C++ and Rust. Each one reads from standard input and writes to
+standard output, so it can be run against a file with the problem's sample input.
+
+C++:
 
 ```sh
 g++ -std=c++17 -O2 -Wall -o solution.exe problems/introductory_problems/weird_algorithm.cpp
+./solution.exe < input.txt
+```
+
+Rust:
+
+```sh
+rustc -O -o solution.exe problems/dynamic_programming/minimizing_coins.rs
 ./solution.exe < input.txt
 ```
 
@@ -41,7 +55,7 @@ Executables (`*.exe`) are ignored via `.gitignore`.
 | ------------------------- |  :----:  |
 | Introductory Problems     |    24    |
 | Sorting and Searching     |    2     |
-| Dynamic Programming       |    1     |
+| Dynamic Programming       |    2     |
 | Graph Algorithms          |    0     |
 | Range Queries             |    0     |
 | Tree Algorithms           |    0     |
