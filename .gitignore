@@ -1,2 +1,5 @@
 *.exe
 .vscode
+Cargo.toml
+Cargo.lock
+target
